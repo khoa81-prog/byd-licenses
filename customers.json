@@ -1,5 +1,16 @@
 [
   {
+    "id": "dfe9c22f-a1fd-446f-b7df-70e1a8e86e6d",
+    "deviceId": "9E26-F51D-0DE2",
+    "cleanId": "9E26F51D0DE2",
+    "licenseKey": "BYD2-OYCBB-Z4QJF-FEQMJ-47RBO-D27XK-WNPTA-C3IFO-HPC4C-K3NWT-XYRJE-Z6S3A-ZPCIS-MCMAO-RU7ZS-5FVIZ-3CWSJ-ZUBKX-GKTTY-HKPRI-27GY7-UDA",
+    "customerName": "samsung SM-S938B • BYD Control",
+    "phone": "Thanh\/ key 5",
+    "note": "",
+    "createdAtMs": 1796959447627,
+    "updatedAtMs": 1796966542711
+  },
+  {
     "id": "4aeadadc-1717-4ed0-8a95-d951c904c9b3",
     "deviceId": "B36B-EEB6-AE57",
     "cleanId": "B36BEEB6AE57",
@@ -53,17 +64,6 @@
     "note": "",
     "createdAtMs": 1796961951537,
     "updatedAtMs": 1796961990597
-  },
-  {
-    "id": "7dc29927-7e87-4ea6-9cbb-74887adb0e28",
-    "deviceId": "9E26-F51D-0DE2",
-    "cleanId": "9E26F51D0DE2",
-    "licenseKey": "BYD2-OYCBB-Z4QJF-FEQMJ-47RBO-D27XK-WNPTA-C3IFO-HPC4C-K3NWT-XYRJE-Z6S3A-ZPCIS-MCMAO-RU7ZS-5FVIZ-3CWSJ-ZUBKX-GKTTY-HKPRI-27GY7-UDA",
-    "customerName": "samsung SM-S938B • BYD Control",
-    "phone": "Thanh\/ key 5",
-    "note": "",
-    "createdAtMs": 1796959447627,
-    "updatedAtMs": 1796959511464
   },
   {
     "id": "64b7b345-c682-4bd1-943e-946416401cdc",
