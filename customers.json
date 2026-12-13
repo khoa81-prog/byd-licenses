@@ -1,5 +1,16 @@
 [
   {
+    "id": "afa86166-1f3f-4859-982f-cc6c71877122",
+    "deviceId": "784A-B97F-5B50",
+    "cleanId": "784AB97F5B50",
+    "licenseKey": "BYD2-G4KQY-JLXWI-EUFO2-CXJ75-AIQ77-7SUT3-D22EC-QOTA3-4Z3MU-QB4YD-DELCK-O5QDF-DOX6O-KREEZ-DW4KW-LAULP-W6FER-PFPGE-OAWRL-PSQCA-2AY",
+    "customerName": "admin",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1797183770956,
+    "updatedAtMs": 1797183774534
+  },
+  {
     "id": "580bc152-82a2-46e0-85e0-745486d7ff93",
     "deviceId": "A8AD-5426-B484",
     "cleanId": "A8AD5426B484",
