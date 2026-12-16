@@ -1,5 +1,16 @@
 [
   {
+    "id": "1acfa47a-7eec-4b38-952b-582c2ce36f0c",
+    "deviceId": "FF5E-C427-17F6",
+    "cleanId": "FF5EC42717F6",
+    "licenseKey": "BYD2-4MEIL-JK6HF-VS5BB-JFP4E-UI647-FVELS-NEEBO-3FKLY-436KY-LNAE2-ZC4MQ-VB7PJ-AVB46-LTPIM-CMFIQ-UXT57-WKVCL-HFASE-FUQLD-GEFPD-4BY",
+    "customerName": "BYD AUTO • Charge Control",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1797393300111,
+    "updatedAtMs": 1797393302332
+  },
+  {
     "id": "208182d6-409c-4a49-89f8-aa62c6fb3fd0",
     "deviceId": "6786-36B9-A71D",
     "cleanId": "678636B9A71D",
