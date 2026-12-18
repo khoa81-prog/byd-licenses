@@ -1,5 +1,16 @@
 [
   {
+    "id": "fee90be5-fc40-44a5-9568-24a19e507cc5",
+    "deviceId": "D284-CE0B-830B",
+    "cleanId": "D284CE0B830B",
+    "licenseKey": "BYD2-BHPWR-DLPOV-LCEIS-NGQCQ-EL2FJ-LQW5K-HUOOG-5BKID-XIADC-GM6IS-G4JTJ-RHBLX-AAGAR-3YJZQ-OUGXD-TQ4SB-GIMSK-HEI46-Q4DZ2-3X7U3-IBI",
+    "customerName": "NGUYEN BYD M6 • Charge Control",
+    "phone": "Hiếu Py",
+    "note": "",
+    "createdAtMs": 1797572966017,
+    "updatedAtMs": 1797573011600
+  },
+  {
     "id": "d247083c-6de2-45c1-a91a-b7077248edd3",
     "deviceId": "D747-BEE8-83EA",
     "cleanId": "D747BEE883EA",
@@ -9,17 +20,6 @@
     "note": "",
     "createdAtMs": 1797572980807,
     "updatedAtMs": 1797572982816
-  },
-  {
-    "id": "0570bc42-0b8f-463a-a9d1-50fe54a86ed7",
-    "deviceId": "D284-CE0B-830B",
-    "cleanId": "D284CE0B830B",
-    "licenseKey": "BYD2-BHPWR-DLPOV-LCEIS-NGQCQ-EL2FJ-LQW5K-HUOOG-5BKID-XIADC-GM6IS-G4JTJ-RHBLX-AAGAR-3YJZQ-OUGXD-TQ4SB-GIMSK-HEI46-Q4DZ2-3X7U3-IBI",
-    "customerName": "NGUYEN BYD M6 • Charge Control",
-    "phone": "",
-    "note": "",
-    "createdAtMs": 1797572966017,
-    "updatedAtMs": 1797572968185
   },
   {
     "id": "143fed5b-6ac4-45ca-9f33-25516bdd76d2",
