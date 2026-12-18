@@ -1,5 +1,16 @@
 [
   {
+    "id": "d6fa04bd-6df7-45bc-84e6-450e33638253",
+    "deviceId": "D747-BEE8-83EA",
+    "cleanId": "D747BEE883EA",
+    "licenseKey": "BYD2-QK7S7-SCYPY-BSE6X-YTPNC-2QORI-BPKH2-GGXJP-IXSLJ-5UKS7-7V46T-UP5PA-LJVH6-O7I5S-WIWCS-ESSWL-AUIYV-SOATR-QNFV3-SSEEA-XACGZ-EDY",
+    "customerName": "Xiaomi 2406APNFAG • BYD Control",
+    "phone": "Hiếu Py",
+    "note": "",
+    "createdAtMs": 1797572980807,
+    "updatedAtMs": 1797573022186
+  },
+  {
     "id": "fee90be5-fc40-44a5-9568-24a19e507cc5",
     "deviceId": "D284-CE0B-830B",
     "cleanId": "D284CE0B830B",
@@ -9,17 +20,6 @@
     "note": "",
     "createdAtMs": 1797572966017,
     "updatedAtMs": 1797573011600
-  },
-  {
-    "id": "d247083c-6de2-45c1-a91a-b7077248edd3",
-    "deviceId": "D747-BEE8-83EA",
-    "cleanId": "D747BEE883EA",
-    "licenseKey": "BYD2-QK7S7-SCYPY-BSE6X-YTPNC-2QORI-BPKH2-GGXJP-IXSLJ-5UKS7-7V46T-UP5PA-LJVH6-O7I5S-WIWCS-ESSWL-AUIYV-SOATR-QNFV3-SSEEA-XACGZ-EDY",
-    "customerName": "Xiaomi 2406APNFAG • BYD Control",
-    "phone": "",
-    "note": "",
-    "createdAtMs": 1797572980807,
-    "updatedAtMs": 1797572982816
   },
   {
     "id": "143fed5b-6ac4-45ca-9f33-25516bdd76d2",
