@@ -1,5 +1,16 @@
 [
   {
+    "id": "0570bc42-0b8f-463a-a9d1-50fe54a86ed7",
+    "deviceId": "D284-CE0B-830B",
+    "cleanId": "D284CE0B830B",
+    "licenseKey": "BYD2-BHPWR-DLPOV-LCEIS-NGQCQ-EL2FJ-LQW5K-HUOOG-5BKID-XIADC-GM6IS-G4JTJ-RHBLX-AAGAR-3YJZQ-OUGXD-TQ4SB-GIMSK-HEI46-Q4DZ2-3X7U3-IBI",
+    "customerName": "NGUYEN BYD M6 • Charge Control",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1797572966017,
+    "updatedAtMs": 1797572968185
+  },
+  {
     "id": "143fed5b-6ac4-45ca-9f33-25516bdd76d2",
     "deviceId": "D7B5-73DF-A0FD",
     "cleanId": "D7B573DFA0FD",
