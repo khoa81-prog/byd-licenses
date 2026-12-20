@@ -1,5 +1,16 @@
 [
   {
+    "id": "0f9bc498-028c-4700-8c9f-88a55e688751",
+    "deviceId": "855F-0DD4-319A",
+    "cleanId": "855F0DD4319A",
+    "licenseKey": "BYD2-DFXKJ-7EUSK-GOGUU-Z4KXK-AQBUZ-L6NWH-GWI2U-ZJ45L-AZSCZ-3H2ID-HYG6N-WDYA5-BPE7R-EP5BQ-G74WD-5VU4M-UF7HS-26NQN-ATHKH-2YI6O-QAQ",
+    "customerName": "BYD AUTO • Charge Control",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1797754100385,
+    "updatedAtMs": 1797754135919
+  },
+  {
     "id": "4bed7e31-0cb9-4721-9d78-4a96e5fa3664",
     "deviceId": "0EE5-34D6-74D3",
     "cleanId": "0EE534D674D3",
@@ -9,17 +20,6 @@
     "note": "",
     "createdAtMs": 1797754127953,
     "updatedAtMs": 1797754129991
-  },
-  {
-    "id": "ba8b85ac-ac5f-4cfd-b4a0-d0a5bdac908c",
-    "deviceId": "855F-0DD4-319A",
-    "cleanId": "855F0DD4319A",
-    "licenseKey": "BYD2-DFXKJ-7EUSK-GOGUU-Z4KXK-AQBUZ-L6NWH-GWI2U-ZJ45L-AZSCZ-3H2ID-HYG6N-WDYA5-BPE7R-EP5BQ-G74WD-5VU4M-UF7HS-26NQN-ATHKH-2YI6O-QAQ",
-    "customerName": "BYD AUTO • Charge Control",
-    "phone": "Hiếu Py",
-    "note": "",
-    "createdAtMs": 1797754100385,
-    "updatedAtMs": 1797754119820
   },
   {
     "id": "db70b4b7-3efe-4dd3-a44c-5fadf10ddcae",
