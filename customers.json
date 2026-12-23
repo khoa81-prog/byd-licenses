@@ -1,5 +1,16 @@
 [
   {
+    "id": "3e0c986b-1875-4590-b1a4-3eaca347e8ef",
+    "deviceId": "3D16-1C59-C765",
+    "cleanId": "3D161C59C765",
+    "licenseKey": "BYD2-XSHGF-LWKGT-YAKSQ-WPVAB-WDRSV-R2WS4-Y2TAI-LQYM3-XBOX6-HGZLN-2EUWL-DXV2X-QPWJY-UIZ2F-DHLVB-CYRQR-NAHA7-AJ6XQ-XYOYS-VSFYP-GBA",
+    "customerName": "iOS WebApp • BYD Control Máy phụ (Xe 367D-F739-7CE2)",
+    "phone": "Thanh",
+    "note": "",
+    "createdAtMs": 1798009984633,
+    "updatedAtMs": 1798010016757
+  },
+  {
     "id": "bb2cc3d7-65a1-4274-805e-b8b994372c43",
     "deviceId": "367D-F739-7CE2",
     "cleanId": "367DF7397CE2",
@@ -9,17 +20,6 @@
     "note": "",
     "createdAtMs": 1798009978969,
     "updatedAtMs": 1798010010521
-  },
-  {
-    "id": "00d0d9f4-3bbb-48aa-957c-d9b0cbc9ba5f",
-    "deviceId": "3D16-1C59-C765",
-    "cleanId": "3D161C59C765",
-    "licenseKey": "BYD2-XSHGF-LWKGT-YAKSQ-WPVAB-WDRSV-R2WS4-Y2TAI-LQYM3-XBOX6-HGZLN-2EUWL-DXV2X-QPWJY-UIZ2F-DHLVB-CYRQR-NAHA7-AJ6XQ-XYOYS-VSFYP-GBA",
-    "customerName": "iOS WebApp • BYD Control Máy phụ (Xe 367D-F739-7CE2)",
-    "phone": "",
-    "note": "",
-    "createdAtMs": 1798009984633,
-    "updatedAtMs": 1798009986621
   },
   {
     "id": "4d79285c-92b5-4138-bb66-32fe4d49b881",
