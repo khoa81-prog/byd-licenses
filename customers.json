@@ -1,5 +1,16 @@
 [
   {
+    "id": "d3d99460-beed-41aa-a042-9f530acbf461",
+    "deviceId": "B724-9392-574E",
+    "cleanId": "B7249392574E",
+    "licenseKey": "BYD2-GB5F5-QNJQN-Y4YZP-EMCQ5-MD5CA-IJ4US-ZAKSD-REKIJ-VY6SR-AZ2JH-D5VAQ-4734C-Y2K5F-LZTFQ-F3F2I-672RK-VJYHJ-SDMOF-GU2SD-MYWCD-KAQ",
+    "customerName": "iPhone WebApp • BYD Control Máy phụ (Xe EB16-D10C-4DB7)",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1798523678325,
+    "updatedAtMs": 1798523680556
+  },
+  {
     "id": "72b4c13c-4112-43bd-b9a0-684bbaebf571",
     "deviceId": "AEC2-E2D3-829D",
     "cleanId": "AEC2E2D3829D",
