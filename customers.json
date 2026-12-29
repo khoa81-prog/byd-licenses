@@ -1,5 +1,16 @@
 [
   {
+    "id": "e8fda51c-d2aa-41b9-aca5-b1eba005478c",
+    "deviceId": "9807-329B-BF55",
+    "cleanId": "9807329BBF55",
+    "licenseKey": "BYD2-5M5AD-NF62R-IZU2P-7CSJA-ZSTEE-XPV4P-5AKPD-ZSUJC-OOI3J-JMR2Y-445UL-EHLHK-ACJ23-ITPA2-V6FNT-AIX3U-YOTF2-FLBVQ-ENYV3-HNF4M-QCY",
+    "customerName": "Thanh-Sealion 6",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1798564745103,
+    "updatedAtMs": 1798564747374
+  },
+  {
     "id": "e7f66f6c-f868-4bc2-aa1d-0c4ca3c5aa7b",
     "deviceId": "6281-9BA9-C3BF",
     "cleanId": "62819BA9C3BF",
