@@ -1,5 +1,16 @@
 [
   {
+    "id": "d41d6fa0-aedd-4a24-8046-09082bd76eca",
+    "deviceId": "4A8F-0271-C819",
+    "cleanId": "4A8F0271C819",
+    "licenseKey": "BYD2-4BEXB-MW6DV-5VOHU-DZFGN-AZ5HY-RO4P4-U6HDA-LD5JF-7A656-PRJTG-OVCXQ-F2VAQ-UQL3X-BNKRU-NBOWN-R6QE2-ZVLYJ-XPSRV-5C7QP-363I2-ABI",
+    "customerName": "BYD AUTO • BYD Control Xe",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1798695396919,
+    "updatedAtMs": 1798695399267
+  },
+  {
     "id": "518c6cb3-689a-429c-a2d0-dc7a5514f103",
     "deviceId": "8B10-81AA-6B3A",
     "cleanId": "8B1081AA6B3A",
