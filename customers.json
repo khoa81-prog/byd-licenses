@@ -1,5 +1,16 @@
 [
   {
+    "id": "5b0a031a-4fe6-46d3-8546-89be2d02095b",
+    "deviceId": "F7AC-1D16-328D",
+    "cleanId": "F7AC1D16328D",
+    "licenseKey": "BYD2-FR6U5-SFER4-Z52RU-3TIZU-AN56B-D5YKA-RRHIE-7HJ4H-W6UQD-XTPIB-SKKYM-KGUVZ-PH6MO-GHY4O-LLTES-GSNFA-BJDFW-RPH3M-DK7PB-4PKXF-WDI",
+    "customerName": "nubia NX809J • BYD Control",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1798711293756,
+    "updatedAtMs": 1798711295606
+  },
+  {
     "id": "9cda3be1-7c14-4707-8684-9afcaf9fb81e",
     "deviceId": "E84F-685C-8D02",
     "cleanId": "E84F685C8D02",
