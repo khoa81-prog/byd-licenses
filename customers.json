@@ -1,5 +1,16 @@
 [
   {
+    "id": "7047e263-ea4f-4080-8db6-33aa607677f8",
+    "deviceId": "EAD0-7E78-A00E",
+    "cleanId": "EAD07E78A00E",
+    "licenseKey": "BYD2-CZEMV-BEN6J-525FG-3U6VR-EDSZK-BIGX6-2ZZQN-I4CQ7-2LJUC-WUGLZ-EBVMY-7JD6F-D63DB-A62F7-3KOUA-XTCK5-DCWXG-7Q5NO-55K4K-RDCNL-ICI",
+    "customerName": "iPhone • BYD Control Máy phụ (Xe 61C6-DC43-7C7A)",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1798777549200,
+    "updatedAtMs": 1798777551456
+  },
+  {
     "id": "1509d288-2e2e-47b9-bd77-c81273e1be94",
     "deviceId": "DA94-A1F4-852C",
     "cleanId": "DA94A1F4852C",
