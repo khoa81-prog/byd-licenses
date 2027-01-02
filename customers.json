@@ -1,5 +1,16 @@
 [
   {
+    "id": "e5eff911-2d8e-4125-88a7-9ad20ccba889",
+    "deviceId": "FF60-CA94-1562",
+    "cleanId": "FF60CA941562",
+    "licenseKey": "BYD2-B6RZJ-PM5NB-2V6A4-PB7LE-QLUXS-JMO5C-GAS7J-QQYBF-PSZ2L-MDQQ2-ABAFX-5E4VQ-OPCFL-Z45E7-RQDOR-VHL7F-ITY7O-OMU32-NAO4T-PSPPQ-2BQ",
+    "customerName": "OPPO CPH2737 • BYD Control",
+    "phone": "",
+    "note": "",
+    "createdAtMs": 1798887309221,
+    "updatedAtMs": 1798887311766
+  },
+  {
     "id": "7047e263-ea4f-4080-8db6-33aa607677f8",
     "deviceId": "EAD0-7E78-A00E",
     "cleanId": "EAD07E78A00E",
